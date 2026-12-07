@@ -1,0 +1,2 @@
+@font-face{font-family:AgentoSahel;src:url('fonts/Sahel.woff2') format('woff2'),url('fonts/Sahel.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}
+.agento-wrap,.agento-wrap button,.agento-wrap input,.agento-wrap select,.agento-wrap textarea{font-family:AgentoSahel,sans-serif}
